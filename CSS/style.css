@@ -1,0 +1,8 @@
+h1{
+    text-shadow: -10px -15px 4px turquoise;
+}
+p{
+    box-shadow: -10px 10px 5px tan;
+    background-color: chocolate;
+    text-indent: 20px;
+}
